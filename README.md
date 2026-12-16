@@ -25,6 +25,29 @@ Situ-Fashion16k supports two benchmark tasks for situation-aware outfit generati
 
 The dataset is distributed as metadata files in JSONL format and scripts for downloading the corresponding images from their original sources. The original images are not redistributed through this repository.
 
+## Dataset Statistics
+Situ-Fashion16k consists of 16,402 samples collected from three publicly available image datasets. The dataset is divided into training, validation, and test sets at a ratio of 8:1:1.
+
+| Source Dataset | Number of Samples |
+|---|---:|
+| Open Images v7 | 10,246 |
+| MS COCO | 4,606 |
+| Flickr30k | 1,550 |
+| **Total** | **16,402** |
+
+The figure below illustrates the distributions of situation attributes, wearer attributes, fashion item categories, and item colors, as well as the vocabulary of the generated situation and outfit descriptions.
+
+<p align="center">
+  <img src="./figure/dataset_dataset_analysis.pdf" width="100%">
+  <br>
+  <em>Visualization of dataset statistics and generated descriptions in Situ-Fashion16k.</em>
+</p>
+
+Situ-Fashion16k covers a wide variety of wearing situations, including different seasons, weather conditions, locations, and activities, as well as diverse fashion items and outfit compositions. Although the distributions are not uniform, the dataset provides diverse associations between real-world situations and outfits.
+
+Note that the wearer attributes, including gender and age group, are visually inferred by a VLM rather than verified demographic information.
+
+
 ## Getting Started
 
 
