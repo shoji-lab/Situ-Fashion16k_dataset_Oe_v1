@@ -107,7 +107,9 @@ Each subdirectory contains the images corresponding to the records in its respec
 
 ## Maintainer
 Yuma Oe
+
 Shoji Laboratory, Shizuoka University
+
 Web: [https://kodhrt.github.io/](https://kodhrt.github.io/)
 
 ## Citation
