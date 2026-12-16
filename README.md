@@ -1,4 +1,11 @@
-# Situ-Fashion16k_dataset_v1_Oe
+# Situ-Fashion16k_dataset_Oe_v1
+
+
+
+# Maintainer
+Yuma Oe
+Shoji Laboratory, Shizuoka University
+Web: [https://kodhrt.github.io/](https://kodhrt.github.io/)
 
 # Citation
 ```
