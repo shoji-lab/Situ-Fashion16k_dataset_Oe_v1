@@ -122,10 +122,8 @@ The licenses applied to the metadata and source code in this repository do not e
 If you use Situ-Fashion16k in your research, please cite our paper and the relevant source datasets.
 
 ## Maintainer
-Yuma Oe
-
-Shoji Laboratory, Shizuoka University
-
+Yuma Oe  
+Shoji Laboratory, Shizuoka University  
 Web: [https://kodhrt.github.io/](https://kodhrt.github.io/)
 
 ## Citation
