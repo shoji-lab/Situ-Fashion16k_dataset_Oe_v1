@@ -59,7 +59,7 @@ dataset/
 ├── situ-fashion-train.jsonl
 ├── situ-fashion-test.jsonl
 ├── situ-fashion-validation.jsonl
-└── donwload_images.py
+└── download_images.py
 ```
 
 | File | Description |
@@ -67,7 +67,7 @@ dataset/
 | `situ-fashion-train.jsonl` | Metadata for the training set |
 | `situ-fashion-test.jsonl` | Metadata for the test set |
 | `situ-fashion-validation.jsonl` | Metadata for the validation set |
-| `donwload_images.py` | Python script for downloading the corresponding images |
+| `download_images.py` | Python script for downloading the corresponding images |
 
 Each JSONL file contains metadata for the corresponding data split, including situation descriptions, outfit descriptions, and image filenames.
 
@@ -81,6 +81,22 @@ python download_images.py
 ```
 
 The script reads the JSONL metadata files and downloads the corresponding images from their original sources.
+
+The script uses only Python standard libraries and does not require additional package installation.
+
+The script supports parallel downloads, automatic retries, and resumable downloads. Existing non-empty image files are skipped by default.
+
+To check the available options, run:
+
+```bash
+python download_images.py --help
+```
+
+To validate the metadata files without downloading images, run:
+
+```bash
+python download_images.py --dry-run
+```
 
 ### Directory Structure
 
@@ -132,7 +148,7 @@ Web: [https://kodhrt.github.io/](https://kodhrt.github.io/)
   title={Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation},
   author={Yuma Oe, Yuro Kanada, Katsumi Tanaka, Yoshiyuki Shoji},
   booktitle={Proceedings of the 2027 IEEE International Conference on Big Data and Smart Computing (IEEE BigComp 2027)},
-  year={2026},
+  year={2027},
   note={To appear}
 }
 ```
