@@ -105,6 +105,22 @@ dataset/
 
 Each subdirectory contains the images corresponding to the records in its respective JSONL file.
 
+## License and Terms of Use
+
+The original metadata and annotations created for Situ-Fashion16k, including situation and outfit descriptions, are released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+The image download script is released under the [MIT License](https://opensource.org/license/mit).
+
+The original images are not redistributed through this repository and remain subject to their respective licenses and terms of use. Users are responsible for complying with the applicable licenses and terms of the original images and source datasets:
+
+- [MS COCO](https://cocodataset.org/#termsofuse)
+- [Open Images v7](https://storage.googleapis.com/openimages/web/factsfigures_v7.html#licenses)
+- [Flickr30k](https://shannon.cs.illinois.edu/DenotationGraph/)
+
+The licenses applied to the metadata and source code in this repository do not extend to the original images or other third-party materials.
+
+If you use Situ-Fashion16k in your research, please cite our paper and the relevant source datasets.
+
 ## Maintainer
 Yuma Oe
 
