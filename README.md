@@ -47,9 +47,63 @@ Situ-Fashion16k covers a wide variety of wearing situations, including different
 
 Note that the wearer attributes, including gender and age group, are visually inferred by a VLM rather than verified demographic information.
 
+## Dataset Format and Download
+Situ-Fashion16k is distributed as JSONL metadata files and a Python script for downloading the corresponding images from their original sources. The original images are not directly included in this repository.
 
-## Getting Started
+### Dataset Files
 
+The `dataset` directory contains the following files:
+
+```text
+dataset/
+├── situ-fashion-train.jsonl
+├── situ-fashion-test.jsonl
+├── situ-fashion-validation.jsonl
+└── donwload_images.py
+```
+
+| File | Description |
+|---|---|
+| `situ-fashion-train.jsonl` | Metadata for the training set |
+| `situ-fashion-test.jsonl` | Metadata for the test set |
+| `situ-fashion-validation.jsonl` | Metadata for the validation set |
+| `donwload_images.py` | Python script for downloading the corresponding images |
+
+Each JSONL file contains metadata for the corresponding data split, including situation descriptions, outfit descriptions, and image filenames.
+
+### Image Download
+
+To download the images, navigate to the `dataset` directory and execute the following command:
+
+```bash
+cd dataset
+python download_images.py
+```
+
+The script reads the JSONL metadata files and downloads the corresponding images from their original sources.
+
+### Directory Structure
+
+The script automatically creates a directory named `Situ-Fashion` in the current working directory. The downloaded images are organized into three subdirectories according to their data splits.
+
+After downloading, the directory structure will be as follows:
+
+```text
+dataset/
+├── situ-fashion-train.jsonl
+├── situ-fashion-test.jsonl
+├── situ-fashion-validation.jsonl
+├── download_images.py
+└── Situ-Fashion/
+    ├── train/
+    │   └── ...
+    ├── test/
+    │   └── ...
+    └── validation/
+        └── ...
+```
+
+Each subdirectory contains the images corresponding to the records in its respective JSONL file.
 
 ## Maintainer
 Yuma Oe
