@@ -3,7 +3,7 @@ This repository provides **Situ-Fashion16k**, a multimodal dataset comprising 16
 
 This dataset was constructed as part of an academic research project on Fashion Information Access Technologies and is presented in the following paper accepted at IEEE BigComp 2027:
 
-Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation
+**Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation**
 
 ## Overview
 Situ-Fashion16k is a multimodal dataset that associates real-world wearing situations with outfit descriptions and corresponding images of people wearing the outfits. Unlike conventional fashion datasets primarily consisting of product images or fashion snapshots, Situ-Fashion16k captures diverse wearing situations based on observable activities and surrounding environments.
