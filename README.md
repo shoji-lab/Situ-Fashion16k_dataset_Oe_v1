@@ -1,4 +1,4 @@
-# Situ-Fashion16k_dataset_Oe_v1
+# Situ-Fashion16k
 This repository provides **Situ-Fashion16k**, a multimodal dataset comprising 16,402 triplets of natural-language situation descriptions, outfit descriptions, and corresponding images of people wearing the outfits. The dataset is designed to support research on situation-aware outfit generation, including both textual and visual outfit generation.
 
 This dataset was constructed as part of an academic research project on Fashion Information Access Technologies and is presented in the following paper accepted at IEEE BigComp 2027:
