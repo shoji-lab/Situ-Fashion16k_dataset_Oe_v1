@@ -38,7 +38,7 @@ Situ-Fashion16k consists of 16,402 samples collected from three publicly availab
 The figure below illustrates the distributions of situation attributes, wearer attributes, fashion item categories, and item colors, as well as the vocabulary of the generated situation and outfit descriptions.
 
 <p align="center">
-  <img src="./figure/dataset_dataset_analysis.pdf" width="100%">
+  <img src="./figure/dataset_analysis.png" width="100%">
   <br>
   <em>Visualization of dataset statistics and generated descriptions in Situ-Fashion16k.</em>
 </p>
