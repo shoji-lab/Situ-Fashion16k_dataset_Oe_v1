@@ -140,7 +140,7 @@ If you use Situ-Fashion16k in your research, please cite our paper and the relev
 ## Maintainer
 Yuma Oe  
 Shoji Laboratory, Shizuoka University  
-Web: [https://kodhrt.github.io/](https://kodhrt.github.io/)
+Web site: [https://kodhrt.github.io/](https://kodhrt.github.io/)
 
 ## Citation
 ```
